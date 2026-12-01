@@ -4,6 +4,10 @@ A multi-page website for **Atelier Thorne**, a fictional bespoke tailoring house
 
 **Live site:** https://sudarsun-24.github.io/Tailor_trial/
 
+**On my portfolio:** https://sudasun.vercel.app/#atelier-thorne
+
+![Atelier Thorne home page on desktop](docs/screenshots/home.webp)
+
 ## Pages
 
 - **Home**: a hero with a tailor's work ticket, services, the cloth library, recent commissions, client quotes and a booking prompt
