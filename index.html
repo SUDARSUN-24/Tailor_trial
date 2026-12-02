@@ -32,7 +32,7 @@
   --thread-light:#D9848F; /* the same thread, readable on navy */
   --text:#12161E;
   --text-2:#4B5160;
-  --text-3:#6E7380;
+  --text-3:#626775;
   --on-dark:#F5F4F0;
   --on-dark-2:#B9BDC6;
   --rule:rgba(18,22,30,.14);
@@ -167,7 +167,7 @@ main{padding-top:var(--nav-h)}
 .ticket-pin{position:absolute;top:-7px;left:50%;width:13px;height:13px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#d9d9d9,#6d6f75 70%);box-shadow:0 2px 3px rgba(0,0,0,.35)}
 .ticket-top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid rgba(18,22,30,.25);padding-bottom:.55rem;margin-bottom:.7rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:.66rem}
 .ticket dl{display:grid;grid-template-columns:auto 1fr;gap:.12rem 1rem}
-.ticket dt{color:rgba(18,22,30,.6)}
+.ticket dt{color:rgba(18,22,30,.72)}
 .ticket dd{text-align:right;font-weight:500}
 .ticket-cloth{margin-top:.7rem;padding-top:.6rem;border-top:1px solid rgba(18,22,30,.25)}
 .ticket-note{margin-top:.6rem;font-family:var(--f-display);font-style:italic;font-size:1rem;line-height:1.3;color:var(--thread)}
@@ -398,7 +398,7 @@ footer{background:var(--ink);color:var(--on-dark)}
 .foot{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:2.5rem;padding-block:4.5rem 3rem}
 .foot .brand-sub{color:var(--on-dark-2)}
 .foot p{color:var(--on-dark-2);font-size:.95rem;margin-top:1.25rem;max-width:22em}
-.foot h3{font-family:var(--f-mono);font-weight:500;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--thread-light);margin-bottom:1rem}
+.foot h2{font-family:var(--f-mono);font-weight:500;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--thread-light);margin-bottom:1rem}
 .foot ul{list-style:none}
 .foot li{margin-bottom:.45rem}
 .foot li a,.foot li span{font-size:.95rem;color:var(--on-dark-2);text-decoration:none}
@@ -480,7 +480,7 @@ footer{background:var(--ink);color:var(--on-dark)}
 
 <!-- ═════════ NAV ═════════ -->
 <header class="nav" id="nav">
-  <a class="brand" href="#home" aria-label="Atelier Thorne, home">
+  <a class="brand" href="#home">
     <span class="brand-name">Atelier <em>Thorne</em></span>
     <span class="brand-sub">Bespoke tailors · Bangkok</span>
   </a>
@@ -1133,15 +1133,15 @@ footer{background:var(--ink);color:var(--on-dark)}
       <p>Suits, formal wear and ladies' tailoring, cut by hand from a pattern drawn for you alone.</p>
     </div>
     <div>
-      <h3>The house</h3>
+      <h2>The house</h2>
       <ul><li><a href="#about">The atelier</a></li><li><a href="#materials">Cloth library</a></li><li><a href="#gallery">Recent work</a></li></ul>
     </div>
     <div>
-      <h3>Services</h3>
+      <h2>Services</h2>
       <ul><li><a href="#services">Bespoke suiting</a></li><li><a href="#services">Made to measure</a></li><li><a href="#services">Formal &amp; occasion</a></li><li><a href="#services">Alterations</a></li></ul>
     </div>
     <div>
-      <h3>Visit</h3>
+      <h2>Visit</h2>
       <ul><li><a href="#contact">Book a consultation</a></li><li><span>+66 2 234 5678</span></li><li><span>hello@atelierthorne.com</span></li><li><a href="#contact">88/1 Sukhumvit Road</a></li></ul>
     </div>
   </div>
@@ -1151,7 +1151,7 @@ footer{background:var(--ink);color:var(--on-dark)}
   </div>
 </footer>
 
-<div class="book-bar" id="bookBar"><a class="btn btn-solid" href="#contact">Book a consultation <span class="arr" aria-hidden="true">→</span></a></div>
+<aside class="book-bar" id="bookBar" aria-label="Book"><a class="btn btn-solid" href="#contact">Book a consultation <span class="arr" aria-hidden="true">→</span></a></aside>
 
 <script>
 (function(){
