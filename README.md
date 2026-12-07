@@ -6,6 +6,15 @@ A multi-page website for **Atelier Thorne**, a fictional bespoke tailoring house
 
 **On my portfolio:** https://sudasun.vercel.app/#atelier-thorne
 
+| | |
+| --- | --- |
+| **What it is** | A website concept for a made-up bespoke tailoring house in Bangkok, with six pages |
+| **Live site** | https://sudarsun-24.github.io/Tailor_trial/ |
+| **Stack** | HTML, CSS and JavaScript in one file, no build step, hosted on GitHub Pages |
+| **Run it** | Open `index.html` in a browser |
+| **Tests** | No automated tests. I checked every page with axe (no accessibility violations) |
+| **What I built** | I built all of it myself: the design, the six pages, the gallery and the booking form |
+
 ![Atelier Thorne home page on desktop](docs/screenshots/home.webp)
 
 ## Pages
