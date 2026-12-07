@@ -50,6 +50,10 @@ Clone the repo and open `index.html` in a browser.
 
 Made by **Sudasun** ([@SUDARSUN-24](https://github.com/SUDARSUN-24)).
 
+## License
+
+The code is MIT (see [LICENSE](LICENSE)). The photos are not: they are used under the Unsplash License and listed in [`images/CREDITS.md`](images/CREDITS.md).
+
 ## Notes
 
 This is a design concept. The business, people, contact details and testimonials are placeholders. The consultation form does send: requests arrive by email, with Reply going straight to the customer.
