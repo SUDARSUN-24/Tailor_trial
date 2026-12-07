@@ -1,4 +1,4 @@
-# Atelier Thorne — Bespoke Tailors
+# Atelier Thorne: Bespoke Tailors
 
 A multi-page website for **Atelier Thorne**, a fictional bespoke tailoring house in Bangkok. It's built as a single HTML file with vanilla HTML, CSS and JavaScript.
 
