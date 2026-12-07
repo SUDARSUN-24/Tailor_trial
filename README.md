@@ -52,7 +52,7 @@ Made by **Sudasun** ([@SUDARSUN-24](https://github.com/SUDARSUN-24)).
 
 ## License
 
-The code is MIT (see [LICENSE](LICENSE)). The photos are not: they are used under the Unsplash License and listed in [`images/CREDITS.md`](images/CREDITS.md).
+The code is all rights reserved: reuse needs my written permission (see [LICENSE](LICENSE)). The photos are used under the Unsplash License and listed in [`images/CREDITS.md`](images/CREDITS.md).
 
 ## Notes
 
